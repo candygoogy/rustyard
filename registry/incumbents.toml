@@ -2421,3 +2421,11 @@ maker = "WhirlwindFX"
 aliases = ["Signal RGB"]
 apps = ["SignalRGB"]
 os = ["windows"]
+
+[[incumbent]]
+id = "snipping-tool"
+name = "Snipping Tool"
+maker = "Microsoft"
+aliases = ["Snip & Sketch", "Windows Snipping Tool"]
+apps = ["Snipping Tool"]
+os = ["windows"]
