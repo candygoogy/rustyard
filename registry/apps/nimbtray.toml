@@ -1,0 +1,19 @@
+name = "NimbTray"
+repository = "https://github.com/RemDee13/NimbTray"
+category = "productivity"
+description = "A panel at the top edge of the screen with 20+ everyday tools: search, offline translation, AI plan limits, music, a volume for every app, clipboard history, calendar, notes and timers."
+icon = "https://raw.githubusercontent.com/RemDee13/NimbTray/main/assets/icon/nimbtray.png"
+gui = true
+keywords = ["notch", "menu bar", "codex", "claude", "usage", "quota", "pomodoro", "shelf", "tray", "launcher"]
+
+[packages]
+homebrew-cask = "remdee13/tap/nimbtray"
+
+[install.macos]
+type = "dmg"
+asset_pattern = "NimbTray-*-macos-universal.dmg"
+
+[install.windows]
+type = "exe"
+asset_pattern = "NimbTray-*-windows-x64-setup.exe"
+arches = ["x86_64"]
