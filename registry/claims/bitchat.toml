@@ -1,0 +1,85 @@
+[tui]
+state = "yes"
+source = "author"
+checked = "2027-01-02"
+evidence = "https://github.com/Java-Mx/bitchat-rustpy/blob/fad3163d1e454615871a4ab6d69bf7492edcef07/README.md"
+quote = "BitChat application: 100% native Rust (rust/bitchat-core, rust/bitchat-cli, rust/bitchat-tui, rust/bitchat-fw-helper) — a Rust-powered application with a native Ratatui terminal interface and zero Python runtime dependency."
+
+[themes]
+state = "yes"
+source = "author"
+checked = "2027-01-02"
+evidence = "https://github.com/Java-Mx/bitchat-rustpy/blob/fad3163d1e454615871a4ab6d69bf7492edcef07/README.md"
+quote = "Midnight & Platinum Black base themes, 5 accent palettes, comfortable/compact density, full mouse & keyboard parity, responsive Peer Sidebar, 3×2 chat footer actions, theme-adaptable pixel Home wordmark, and remappable keybindings."
+
+[custom-keybindings]
+state = "yes"
+source = "author"
+checked = "2027-01-02"
+evidence = "https://github.com/Java-Mx/bitchat-rustpy/blob/fad3163d1e454615871a4ab6d69bf7492edcef07/README.md"
+quote = "Default TUI Shortcuts (mouse-clickable and remappable in Settings F3 → Performance):"
+
+[config-file]
+state = "yes"
+source = "author"
+checked = "2027-01-02"
+evidence = "https://github.com/Java-Mx/bitchat-rustpy/blob/fad3163d1e454615871a4ab6d69bf7492edcef07/docs/ARCHITECTURE.md"
+quote = "User data stored in ~/.bitchat/ (identity.json, config.json, updates/cache.json) remains backward-compatible across upgrades."
+
+[machine-readable-output]
+state = "yes"
+source = "author"
+checked = "2027-01-02"
+evidence = "https://github.com/Java-Mx/bitchat-rustpy/blob/fad3163d1e454615871a4ab6d69bf7492edcef07/README.md"
+quote = "Shares TUI palette tokens on TTYs, honors NO_COLOR/--no-color/non-TTY piping, supports --json, --quiet, --verbose, and provides settings, update, status, peers, diagnostics, and hardened --cli REPL."
+
+[works-offline]
+state = "yes"
+source = "author"
+checked = "2027-01-02"
+evidence = "https://github.com/Java-Mx/bitchat-rustpy/blob/fad3163d1e454615871a4ab6d69bf7492edcef07/README.md"
+quote = "Start in zero-radio Offline mode"
+note = "Supports Bluetooth LE (Windows/Linux), local Wi-Fi/LAN mesh (Windows/Linux/macOS), and zero-radio Offline mode without internet access."
+
+[no-account]
+state = "yes"
+source = "author"
+checked = "2027-01-02"
+evidence = "https://github.com/Java-Mx/bitchat-rustpy/blob/fad3163d1e454615871a4ab6d69bf7492edcef07/README.md"
+quote = "Zero Python runtime · Embedded Ratatui TUI · Unified CLI · Built-in Update Center · No servers · No accounts"
+
+[no-telemetry]
+state = "yes"
+source = "author"
+checked = "2027-01-02"
+evidence = "https://github.com/Java-Mx/bitchat-rustpy/blob/fad3163d1e454615871a4ab6d69bf7492edcef07/README.md"
+quote = "Ephemeral in-memory chat history (zero SQLite, zero disk chat logs), owner-only identity file permissions (Win32 protected DACL / POSIX 0600), and zero telemetry."
+
+[end-to-end-encryption]
+state = "yes"
+source = "author"
+checked = "2027-01-02"
+evidence = "https://github.com/Java-Mx/bitchat-rustpy/blob/fad3163d1e454615871a4ab6d69bf7492edcef07/README.md"
+quote = "Decentralized, end-to-end encrypted peer-to-peer terminal messenger over Bluetooth LE and local Wi-Fi/LAN — 100% Native Rust"
+
+[peer-to-peer]
+state = "yes"
+source = "author"
+checked = "2027-01-02"
+evidence = "https://github.com/Java-Mx/bitchat-rustpy/blob/fad3163d1e454615871a4ab6d69bf7492edcef07/README.md"
+quote = "BitChat (v0.7.2 — Stable Release) is a 100% native Rust decentralized peer-to-peer terminal messenger implementing the BitChat Version 1 wire protocol."
+
+[single-binary]
+state = "yes"
+source = "author"
+checked = "2027-01-02"
+evidence = "https://github.com/Java-Mx/bitchat-rustpy/blob/fad3163d1e454615871a4ab6d69bf7492edcef07/README.md"
+quote = "100% Native Rust Single Binary: Zero Python, zero PyO3, zero external runtime dependencies."
+
+[auto-update]
+state = "partial"
+source = "author"
+checked = "2027-01-02"
+evidence = "https://github.com/Java-Mx/bitchat-rustpy/blob/fad3163d1e454615871a4ab6d69bf7492edcef07/README.md"
+quote = "Check, inspect release notes, and download verified updates from Settings (F3) → Updates or via CLI:"
+note = "Discovers official GitHub Releases and downloads SHA-256 verified installers from the app or CLI, then hands off installation to the user or package manager."

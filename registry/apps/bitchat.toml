@@ -1,6 +1,6 @@
 name = "BitChat"
 repository = "https://github.com/Java-Mx/bitchat-rustpy"
-description = "A decentralized, end-to-end encrypted peer-to-peer terminal messenger supporting Bluetooth LE and local Wi-Fi/LAN mesh networking without central servers or accounts."
+description = "A 100% native Rust decentralized, end-to-end encrypted peer-to-peer terminal messenger supporting Bluetooth LE and local Wi-Fi/LAN mesh networking without central servers or accounts."
 category = "social"
 icon = "https://raw.githubusercontent.com/Java-Mx/bitchat-rustpy/HEAD/packaging/linux/icons/hicolor/256x256/apps/bitchat.png"
 binaries = ["bitchat"]
